@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OceanVerse • Marine Life</title>
+  <meta name="description" content="OceanVerse - ocean themed multi-page website UI" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="OceanVerse">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 38c8-10 16-10 24 0s16 10 24 0" stroke="rgba(49,214,255,.95)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M14 48c6-7 12-7 18 0s12 7 18 0" stroke="rgba(111,255,233,.85)" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="52" cy="18" r="6" fill="rgba(49,214,255,.18)" stroke="rgba(49,214,255,.45)" stroke-width="2"/>
+        </svg>
+        <span>OceanVerse</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="marine-life.html">Marine Life</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="actions">
+        <button class="icon-btn mobile-toggle" data-toggle="menu" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="rgba(255,255,255,.85)" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <a class="btn btn-ghost" href="contact.html">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 4h16v16H4V4Z" stroke="rgba(49,214,255,.7)" stroke-width="2"/>
+            <path d="m4 6 8 7 8-7" stroke="rgba(49,214,255,.7)" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          Get in touch
+        </a>
+        <a class="btn btn-primary" href="explore.html">
+          Dive In
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 12h12" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            <path d="m13 6 6 6-6 6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  
+<main data-page="life">
+  <section class="hero" style="padding:46px 0 18px">
+    <div class="bubbles" data-count="18"></div>
+    <div class="container">
+      <div class="reveal">
+        <div class="kicker"><span class="pill">Marine Life</span> Cards + chip filtering</div>
+        <h1 class="h1" style="font-size:clamp(30px,3.6vw,44px)">Meet the Creatures</h1>
+        <p class="lead">Each card includes tags and a mini “depth range” chip you can customize.</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <div class="chips">
+          <span class="chip active" data-filter="all">All</span>
+          <span class="chip" data-filter="reef">Reef</span>
+          <span class="chip" data-filter="mammal">Mammals</span>
+          <span class="chip" data-filter="deep">Deep Sea</span>
+          <span class="chip" data-filter="turtle">Turtles</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:10px">
+    <div class="container list">
+      <article class="card species reveal" data-tag="mammal">
+        <div class="avatar">
+          <svg viewBox="0 0 520 280" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M60 150c90-70 210-90 310-55 70 25 96 66 140 85-34 38-82 70-154 78-130 14-246-26-296-108Z"
+              fill="rgba(49,214,255,.16)" stroke="rgba(49,214,255,.55)" stroke-width="3" />
+            <circle cx="360" cy="150" r="6" fill="rgba(255,255,255,.8)"/>
+          </svg>
+        </div>
+        <h3>Blue Whale</h3>
+        <p>Largest animal on Earth. Calm, powerful, and iconic for ocean awareness.</p>
+        <div class="kv">
+          <span class="pill">Surface–500m</span>
+          <span class="pill">mammal</span>
+        </div>
+      </article>
+
+      <article class="card species reveal" data-tag="reef">
+        <div class="avatar">
+          <svg viewBox="0 0 520 280" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M90 200c20-60 30-70 60-110 18 10 30 30 36 58 8-16 22-34 40-44 20 30 22 66 6 98 20-10 44-8 72 6-30 28-70 44-122 44-44 0-76-12-92-52Z"
+              fill="rgba(255,107,107,.10)" stroke="rgba(111,255,233,.55)" stroke-width="3" />
+            <path d="M280 210c28-48 54-72 86-112 20 18 34 44 34 78 14-10 34-14 58-8-20 30-60 56-118 62"
+              fill="rgba(49,214,255,.10)" stroke="rgba(49,214,255,.55)" stroke-width="3"/>
+          </svg>
+        </div>
+        <h3>Coral Reef</h3>
+        <p>Not a single animal — a whole ecosystem. Bright colors, high biodiversity.</p>
+        <div class="kv">
+          <span class="pill">0–50m</span>
+          <span class="pill">reef</span>
+        </div>
+      </article>
+
+      <article class="card species reveal" data-tag="turtle reef">
+        <div class="avatar">
+          <svg viewBox="0 0 520 280" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M240 78c44 0 82 28 98 68 18 46-4 96-56 114-64 22-132-8-152-70-18-56 26-112 110-112Z"
+              fill="rgba(49,214,255,.12)" stroke="rgba(49,214,255,.60)" stroke-width="3"/>
+            <path d="M146 142c-26 0-44 16-50 36 22 6 46-6 56-26" fill="rgba(111,255,233,.14)" stroke="rgba(111,255,233,.55)" stroke-width="3"/>
+            <path d="M338 142c26 0 44 16 50 36-22 6-46-6-56-26" fill="rgba(111,255,233,.14)" stroke="rgba(111,255,233,.55)" stroke-width="3"/>
+            <path d="M244 206c-18 22-16 44 0 64 18-12 26-34 16-56" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.35)" stroke-width="3"/>
+          </svg>
+        </div>
+        <h3>Sea Turtle</h3>
+        <p>Often found near reefs and seagrass. A gentle swimmer with long migrations.</p>
+        <div class="kv">
+          <span class="pill">0–200m</span>
+          <span class="pill">turtle</span>
+        </div>
+      </article>
+
+      <article class="card species reveal" data-tag="deep">
+        <div class="avatar" style="background:
+          radial-gradient(260px 160px at 35% 25%, rgba(49,214,255,.18), transparent 62%),
+          radial-gradient(260px 160px at 75% 30%, rgba(255,107,107,.10), transparent 58%),
+          linear-gradient(180deg, rgba(4,20,38,.65), rgba(2,10,20,.95));">
+          <svg viewBox="0 0 520 280" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M80 160c60-52 120-70 194-58 44 8 78 30 122 56-22 28-54 54-104 66-98 24-172-6-212-64Z"
+              fill="rgba(49,214,255,.10)" stroke="rgba(49,214,255,.50)" stroke-width="3"/>
+            <circle cx="312" cy="150" r="7" fill="rgba(255,255,255,.85)"/>
+            <path d="M314 150c30-34 56-52 104-52" stroke="rgba(255,107,107,.45)" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="426" cy="98" r="10" fill="rgba(255,107,107,.18)" stroke="rgba(255,107,107,.45)" stroke-width="3"/>
+          </svg>
+        </div>
+        <h3>Anglerfish</h3>
+        <p>Deep-sea hunter using a glowing lure. Perfect example of bioluminescence.</p>
+        <div class="kv">
+          <span class="pill">1000m+</span>
+          <span class="pill">deep</span>
+        </div>
+      </article>
+
+      <article class="card species reveal" data-tag="mammal">
+        <div class="avatar">
+          <svg viewBox="0 0 520 280" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M70 170c54-44 118-62 184-52 52 8 92 30 146 60-20 24-46 44-90 54-88 20-160-6-240-62Z"
+              fill="rgba(111,255,233,.12)" stroke="rgba(111,255,233,.55)" stroke-width="3"/>
+            <circle cx="300" cy="160" r="6" fill="rgba(255,255,255,.8)"/>
+            <path d="M240 160c14 10 26 10 40 0" stroke="rgba(255,255,255,.55)" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Dolphin</h3>
+        <p>Smart and social. Known for playful movement and teamwork.</p>
+        <div class="kv">
+          <span class="pill">Surface–300m</span>
+          <span class="pill">mammal</span>
+        </div>
+      </article>
+
+      <article class="card species reveal" data-tag="reef deep">
+        <div class="avatar">
+          <svg viewBox="0 0 520 280" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M120 210c30-72 52-110 102-150 18 30 18 62 2 98 30-10 60-8 94 8-34 36-92 62-146 62-28 0-46-6-52-18Z"
+              fill="rgba(49,214,255,.10)" stroke="rgba(49,214,255,.55)" stroke-width="3"/>
+            <path d="M270 220c10-40 30-74 62-110 18 20 26 44 20 72 22-8 44-6 66 6-24 24-70 44-116 46"
+              fill="rgba(255,107,107,.08)" stroke="rgba(111,255,233,.45)" stroke-width="3"/>
+          </svg>
+        </div>
+        <h3>Soft Corals</h3>
+        <p>Flowing structures that create hiding spots for fish and tiny organisms.</p>
+        <div class="kv">
+          <span class="pill">20–200m</span>
+          <span class="pill">reef</span>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand" style="gap:10px; margin-bottom:10px;">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M10 38c8-10 16-10 24 0s16 10 24 0" stroke="rgba(49,214,255,.95)" stroke-width="4" stroke-linecap="round"/>
+            <path d="M14 48c6-7 12-7 18 0s12 7 18 0" stroke="rgba(111,255,233,.85)" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <span>OceanVerse</span>
+        </div>
+        <p class="note">A clean, modern multi-page UI inspired by the calm glow of the deep ocean.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <div class="note" style="display:grid; gap:6px">
+          <a href="explore.html">Explore zones</a>
+          <a href="gallery.html">Photo gallery</a>
+          <a href="marine-life.html">Marine life</a>
+        </div>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <p class="note">Email: hello@oceanverse.example<br/>Instagram · YouTube · TikTok</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

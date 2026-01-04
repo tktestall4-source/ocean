@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OceanVerse • Contact</title>
+  <meta name="description" content="OceanVerse - ocean themed multi-page website UI" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="OceanVerse">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 38c8-10 16-10 24 0s16 10 24 0" stroke="rgba(49,214,255,.95)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M14 48c6-7 12-7 18 0s12 7 18 0" stroke="rgba(111,255,233,.85)" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="52" cy="18" r="6" fill="rgba(49,214,255,.18)" stroke="rgba(49,214,255,.45)" stroke-width="2"/>
+        </svg>
+        <span>OceanVerse</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="marine-life.html">Marine Life</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="actions">
+        <button class="icon-btn mobile-toggle" data-toggle="menu" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="rgba(255,255,255,.85)" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <a class="btn btn-ghost" href="contact.html">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 4h16v16H4V4Z" stroke="rgba(49,214,255,.7)" stroke-width="2"/>
+            <path d="m4 6 8 7 8-7" stroke="rgba(49,214,255,.7)" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          Get in touch
+        </a>
+        <a class="btn btn-primary" href="explore.html">
+          Dive In
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 12h12" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            <path d="m13 6 6 6-6 6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  
+<main>
+  <section class="hero" style="padding:46px 0 18px">
+    <div class="bubbles" data-count="18"></div>
+    <div class="container">
+      <div class="reveal">
+        <div class="kicker"><span class="pill">Contact</span> Send a message</div>
+        <h1 class="h1" style="font-size:clamp(30px,3.6vw,44px)">Let’s Build Something Blue</h1>
+        <p class="lead">This form is front-end only (demo). You can connect it to Google Forms, Firebase, or your backend later.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:10px">
+    <div class="container split">
+      <article class="panel reveal">
+        <div class="head">
+          <div>
+            <h3>Message</h3>
+            <span>Demo submit</span>
+          </div>
+          <span class="pill">Form</span>
+        </div>
+        <div class="body">
+          <form class="form" data-contact>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div class="field">
+              <label for="msg">Message</label>
+              <textarea id="msg" name="msg" placeholder="Tell me what you want to build..." required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+          </form>
+        </div>
+      </article>
+
+      <article class="panel reveal">
+        <div class="head">
+          <div>
+            <h3>Info</h3>
+            <span>Replace with your own</span>
+          </div>
+          <span class="pill">Details</span>
+        </div>
+        <div class="body">
+          <p>
+            <b>Email:</b> hello@oceanverse.example<br/>
+            <b>Location:</b> Vietnam (remote)<br/>
+            <b>Social:</b> Instagram · TikTok · YouTube
+          </p>
+          <p class="note" style="margin-top:10px">
+            Tip: If you want a real working form quickly, connect it to a Google Form or Formspree.
+          </p>
+          <div class="badge" style="margin-top:12px">
+            <span class="pill">Nice</span>
+            Add a map image or embedded map here.
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand" style="gap:10px; margin-bottom:10px;">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M10 38c8-10 16-10 24 0s16 10 24 0" stroke="rgba(49,214,255,.95)" stroke-width="4" stroke-linecap="round"/>
+            <path d="M14 48c6-7 12-7 18 0s12 7 18 0" stroke="rgba(111,255,233,.85)" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <span>OceanVerse</span>
+        </div>
+        <p class="note">A clean, modern multi-page UI inspired by the calm glow of the deep ocean.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <div class="note" style="display:grid; gap:6px">
+          <a href="explore.html">Explore zones</a>
+          <a href="gallery.html">Photo gallery</a>
+          <a href="marine-life.html">Marine life</a>
+        </div>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <p class="note">Email: hello@oceanverse.example<br/>Instagram · YouTube · TikTok</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

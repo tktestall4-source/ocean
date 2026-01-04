@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OceanVerse • Gallery</title>
+  <meta name="description" content="OceanVerse - ocean themed multi-page website UI" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="OceanVerse">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 38c8-10 16-10 24 0s16 10 24 0" stroke="rgba(49,214,255,.95)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M14 48c6-7 12-7 18 0s12 7 18 0" stroke="rgba(111,255,233,.85)" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="52" cy="18" r="6" fill="rgba(49,214,255,.18)" stroke="rgba(49,214,255,.45)" stroke-width="2"/>
+        </svg>
+        <span>OceanVerse</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="marine-life.html">Marine Life</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="actions">
+        <button class="icon-btn mobile-toggle" data-toggle="menu" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="rgba(255,255,255,.85)" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <a class="btn btn-ghost" href="contact.html">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 4h16v16H4V4Z" stroke="rgba(49,214,255,.7)" stroke-width="2"/>
+            <path d="m4 6 8 7 8-7" stroke="rgba(49,214,255,.7)" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          Get in touch
+        </a>
+        <a class="btn btn-primary" href="explore.html">
+          Dive In
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 12h12" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            <path d="m13 6 6 6-6 6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  
+<main data-page="gallery">
+  <section class="hero" style="padding:46px 0 18px">
+    <div class="bubbles" data-count="18"></div>
+    <div class="container">
+      <div class="reveal">
+        <div class="kicker"><span class="pill">Gallery</span> Ocean moments & textures</div>
+        <h1 class="h1" style="font-size:clamp(30px,3.6vw,44px)">Photo Wall</h1>
+        <p class="lead">Masonry layout + chip filters. Replace each tile’s placeholder with real images.</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <div class="chips">
+          <span class="chip active" data-filter="all">All</span>
+          <span class="chip" data-filter="coral">Coral</span>
+          <span class="chip" data-filter="deep">Deep Sea</span>
+          <span class="chip" data-filter="mammals">Mammals</span>
+          <span class="chip" data-filter="waves">Waves</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:10px">
+    <div class="container gallery">
+      <!-- Each tile uses a gradient placeholder. Swap .ph with an <img> if you want. -->
+      <article class="tile reveal" data-tag="coral">
+        <div class="ph" style="height:260px"></div>
+        <div class="meta"><b>Coral Garden</b><span>Sunlight Zone · warm colors</span></div>
+      </article>
+      <article class="tile reveal" data-tag="mammals">
+        <div class="ph" style="height:210px; background:
+          radial-gradient(280px 180px at 30% 20%, rgba(111,255,233,.22), transparent 62%),
+          radial-gradient(220px 160px at 70% 40%, rgba(49,214,255,.36), transparent 58%),
+          linear-gradient(180deg, rgba(11,95,165,.65), rgba(6,26,45,.90));"></div>
+        <div class="meta"><b>Whale Passage</b><span>Open Ocean · calm glide</span></div>
+      </article>
+      <article class="tile reveal" data-tag="deep">
+        <div class="ph" style="height:300px; background:
+          radial-gradient(280px 200px at 35% 25%, rgba(49,214,255,.22), transparent 62%),
+          radial-gradient(220px 180px at 70% 30%, rgba(255,107,107,.10), transparent 58%),
+          linear-gradient(180deg, rgba(5,38,70,.65), rgba(2,10,20,.95));"></div>
+        <div class="meta"><b>Midnight Glow</b><span>Deep Sea · bioluminescent hints</span></div>
+      </article>
+      <article class="tile reveal" data-tag="waves">
+        <div class="ph" style="height:240px; background:
+          radial-gradient(260px 170px at 30% 20%, rgba(49,214,255,.38), transparent 62%),
+          radial-gradient(260px 170px at 70% 30%, rgba(111,255,233,.22), transparent 58%),
+          linear-gradient(180deg, rgba(10,120,190,.55), rgba(6,26,45,.90));"></div>
+        <div class="meta"><b>Surface Waves</b><span>Coastline · energy and rhythm</span></div>
+      </article>
+      <article class="tile reveal" data-tag="coral">
+        <div class="ph" style="height:210px; background:
+          radial-gradient(260px 170px at 35% 25%, rgba(255,107,107,.14), transparent 62%),
+          radial-gradient(260px 170px at 70% 30%, rgba(49,214,255,.24), transparent 58%),
+          linear-gradient(180deg, rgba(11,95,165,.62), rgba(6,26,45,.90));"></div>
+        <div class="meta"><b>Reef Texture</b><span>Macro · patterns</span></div>
+      </article>
+      <article class="tile reveal" data-tag="deep">
+        <div class="ph" style="height:265px; background:
+          radial-gradient(260px 170px at 30% 20%, rgba(111,255,233,.14), transparent 62%),
+          radial-gradient(260px 170px at 70% 30%, rgba(49,214,255,.22), transparent 58%),
+          linear-gradient(180deg, rgba(4,20,38,.65), rgba(2,10,20,.95));"></div>
+        <div class="meta"><b>Trench Silence</b><span>Deep Sea · minimal light</span></div>
+      </article>
+      <article class="tile reveal" data-tag="mammals">
+        <div class="ph" style="height:230px; background:
+          radial-gradient(260px 170px at 30% 20%, rgba(49,214,255,.30), transparent 62%),
+          radial-gradient(260px 170px at 70% 30%, rgba(111,255,233,.20), transparent 58%),
+          linear-gradient(180deg, rgba(7,70,130,.55), rgba(6,26,45,.90));"></div>
+        <div class="meta"><b>Dolphin Trail</b><span>Mid water · playful motion</span></div>
+      </article>
+      <article class="tile reveal" data-tag="waves">
+        <div class="ph" style="height:290px; background:
+          radial-gradient(260px 170px at 30% 20%, rgba(49,214,255,.36), transparent 62%),
+          radial-gradient(260px 170px at 70% 30%, rgba(255,255,255,.10), transparent 58%),
+          linear-gradient(180deg, rgba(9,110,175,.55), rgba(6,26,45,.90));"></div>
+        <div class="meta"><b>Spray & Foam</b><span>Surface · bright highlights</span></div>
+      </article>
+    </div>
+  </section>
+</main>
+
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand" style="gap:10px; margin-bottom:10px;">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M10 38c8-10 16-10 24 0s16 10 24 0" stroke="rgba(49,214,255,.95)" stroke-width="4" stroke-linecap="round"/>
+            <path d="M14 48c6-7 12-7 18 0s12 7 18 0" stroke="rgba(111,255,233,.85)" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <span>OceanVerse</span>
+        </div>
+        <p class="note">A clean, modern multi-page UI inspired by the calm glow of the deep ocean.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <div class="note" style="display:grid; gap:6px">
+          <a href="explore.html">Explore zones</a>
+          <a href="gallery.html">Photo gallery</a>
+          <a href="marine-life.html">Marine life</a>
+        </div>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <p class="note">Email: hello@oceanverse.example<br/>Instagram · YouTube · TikTok</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
